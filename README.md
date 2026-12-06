@@ -22,6 +22,7 @@ LeetCode Solutions
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/AbhayPatel5535/DSA/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/AbhayPatel5535/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AbhayPatel5535/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/AbhayPatel5535/DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1725-number-of-rectangles-that-can-form-the-largest-square](https://github.com/AbhayPatel5535/DSA/tree/master/1725-number-of-rectangles-that-can-form-the-largest-square) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/AbhayPatel5535/DSA/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AbhayPatel5535/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -218,6 +219,7 @@ LeetCode Solutions
 | [0012-integer-to-roman](https://github.com/AbhayPatel5535/DSA/tree/master/0012-integer-to-roman) |
 | [0387-first-unique-character-in-a-string](https://github.com/AbhayPatel5535/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/AbhayPatel5535/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/AbhayPatel5535/DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2248-intersection-of-multiple-arrays](https://github.com/AbhayPatel5535/DSA/tree/master/2248-intersection-of-multiple-arrays) |
 | [2367-number-of-arithmetic-triplets](https://github.com/AbhayPatel5535/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/AbhayPatel5535/DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -249,6 +251,7 @@ LeetCode Solutions
 | [0387-first-unique-character-in-a-string](https://github.com/AbhayPatel5535/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1051-height-checker](https://github.com/AbhayPatel5535/DSA/tree/master/1051-height-checker) |
 | [1267-count-servers-that-communicate](https://github.com/AbhayPatel5535/DSA/tree/master/1267-count-servers-that-communicate) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/AbhayPatel5535/DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2248-intersection-of-multiple-arrays](https://github.com/AbhayPatel5535/DSA/tree/master/2248-intersection-of-multiple-arrays) |
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/AbhayPatel5535/DSA/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 ## Bubble Sort
@@ -276,6 +279,7 @@ LeetCode Solutions
 | [0709-to-lower-case](https://github.com/AbhayPatel5535/DSA/tree/master/0709-to-lower-case) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AbhayPatel5535/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AbhayPatel5535/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/AbhayPatel5535/DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1694-reformat-phone-number](https://github.com/AbhayPatel5535/DSA/tree/master/1694-reformat-phone-number) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AbhayPatel5535/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AbhayPatel5535/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -293,6 +297,7 @@ LeetCode Solutions
 | ------- |
 | [0231-power-of-two](https://github.com/AbhayPatel5535/DSA/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/AbhayPatel5535/DSA/tree/master/0342-power-of-four) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/AbhayPatel5535/DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/AbhayPatel5535/DSA/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/AbhayPatel5535/DSA/tree/master/2932-maximum-strong-pair-xor-i) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/AbhayPatel5535/DSA/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |

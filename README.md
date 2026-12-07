@@ -136,6 +136,7 @@ LeetCode Solutions
 | [0605-can-place-flowers](https://github.com/AbhayPatel5535/DSA/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/AbhayPatel5535/DSA/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AbhayPatel5535/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AbhayPatel5535/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AbhayPatel5535/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/AbhayPatel5535/DSA/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AbhayPatel5535/DSA/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -281,6 +282,7 @@ LeetCode Solutions
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AbhayPatel5535/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/AbhayPatel5535/DSA/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1694-reformat-phone-number](https://github.com/AbhayPatel5535/DSA/tree/master/1694-reformat-phone-number) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AbhayPatel5535/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AbhayPatel5535/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AbhayPatel5535/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/AbhayPatel5535/DSA/tree/master/2409-count-days-spent-together) |
@@ -398,4 +400,8 @@ LeetCode Solutions
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/AbhayPatel5535/DSA/tree/master/1201-ugly-number-iii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AbhayPatel5535/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
